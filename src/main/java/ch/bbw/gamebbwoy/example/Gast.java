@@ -37,4 +37,6 @@ public class Gast {
     public void setReistAnInXTagen(int reistAnInXTagen) {
         this.reistAnInXTagen = reistAnInXTagen;
     }
+
+    //okey
 }

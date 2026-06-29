@@ -1,0 +1,27 @@
+flowchart TD
+    A([Start]) --> B[neueZahl = 0]
+
+    B --> C{while = true}
+
+    C --> D{neueZahl < 0?}
+
+    D -- Ja --> E["Ausgabe: Time for a break"]
+    E --> F([Ende])
+
+    D -- Nein --> G{alteZahl % 2 == 0?}
+
+    G -- Ja --> H[alteZahl++]
+    H --> I[neueZahl++]
+    I --> J[continue]
+    J --> C
+
+    G -- Nein --> K{alteZahl % 2 == 1?}
+
+    K -- Ja --> L[alteZahl++]
+    L --> M[neueZahl -= 2]
+    M --> N["Ausgabe: Time to continue"]
+    N --> O[continue]
+    O --> C
+
+    K -- Nein --> P["Ausgabe: And another one."]
+    P --> C
